@@ -1,0 +1,1 @@
+Bienvenue à Git Wiki. Ceci est une page de test ! 
